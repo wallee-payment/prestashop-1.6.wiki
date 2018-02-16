@@ -12,7 +12,7 @@
 ## Installation
 
 1. Upload the module files to the store's module directory using FTP/SSH.
-2. Make sure the module folder name is wallee_payment.
+2. Make sure the module folder name is wallee.
 3. Install the module in the shop
 
 ## Configuration
